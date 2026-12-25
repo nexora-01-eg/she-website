@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   title: { default: 'SHE — BE YOU .. ALWAYS | شنط وشوز', template: '%s — SHE' },
   description: 'SHE — women’s luxury bags & shoes in Egypt. شنط وشوز — اطلبي على واتساب.',
   alternates: { languages: { ar: '/', en: '/en' } },
+  other: { 'she-build-check': 'cf-test-2026-12-25' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
